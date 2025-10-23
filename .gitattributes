@@ -1,1 +1,2 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
 news-recommender/models/news_data.pkl filter=lfs diff=lfs merge=lfs -text
